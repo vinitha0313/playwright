@@ -10,7 +10,7 @@ test("radio button",async({page})=>{
 
     await expect(page.locator('//input[@id="female"]')).not.toBeChecked()
 
-    await page.locator('//input[@id="male"]').uncheck()
+    // await page.locator('//input[@id="male"]').uncheck()
 
     // await page.pause()
 

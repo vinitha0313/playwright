@@ -3,11 +3,11 @@ import {test,expect} from "@playwright/test"
 test("upload single file",async({page})=>{
     await page.goto("https://testautomationpractice.blogspot.com/")
 
-    await page.locator('//input[@id="singleFileinput"]').setInputFiles("C:/Users/ADMIN/Downloads/declan-sun-XNnJH5GBcbw-unsplash.jpg")
+    await page.locator('//input[@id="singleFileinput"]').setInputFiles("C:/Users/ADMIN/Downloads/image.one.jpg")
 
     await page.locator('//button[contains(text(),"Single file"]').click()
 
-    await expect(page.locator('//p[@id="singleFilestatus"]')).toContainText("Single file selected: declan-sun-XNnJH5GBcbw")
+    await expect(page.locator('//p[@id="singleFilestatus"]')).toContainText("Single file selected: image.one.jpg")
 
     // await page.pause()
 })

@@ -6,7 +6,7 @@ test("keyboard action",async({page})=>{
     await page.locator('//textarea[@name="text1"]').fill("playwright")
 
     await page.keyboard.press('Control+A')
-    await page.keyboard.press('Control +C')
+    await page.keyboard.press('Control+C')
     await page.keyboard.press('Tab')
     await page.keyboard.press('Control+V')
 

@@ -6,9 +6,9 @@ test("login using orangeHrm",async({page})=>{
 
     let loginHrm=new Orange(page);  //object creation
 
-    loginHrm.login("Admin","admin123");
+    await loginHrm.login("Admin","admin123");
 
-    await page.pause()
+    // await page.pause()
 
 
 })
